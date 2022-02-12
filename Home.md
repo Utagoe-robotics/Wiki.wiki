@@ -44,6 +44,6 @@ This page is a collection of articles about robotics.
 
 
 # Devices
-- [Jetson Nano Setup](JetsonNano-setup)
-- [Jetson Nano Tips](JetsonNano-tips)
-- [Servo Motors](ServoMotor)
+- [Jetson Nano Setup](Devices/JetsonNano-setup)
+- [Jetson Nano Tips](Devices/JetsonNano-tips)
+- [Servo Motors](Devices/ServoMotor)
