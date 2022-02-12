@@ -16,6 +16,8 @@ To switch the power supply to DC, shorten these pins with a jumper pin.
 
 <img src="fig/jetson-nano-power-dc.jpg" width=200>
 
+# PWM Fan
+`sudo sh -c 'echo 255 > /sys/devices/pwm-fan/target_pwm'`
 
 # WiFi
 Jetson Nano doesn't have any wireless module including WiFi and Bluetooth.
@@ -73,6 +75,8 @@ $ sudo nvpmodel -m 0
 $ sudo jetson_clocks
 $ chmod +x install_opencv-3.4.0.sh
 $ sudo ./install_opencv-3.4.0.sh
+$ sudo ln -s /usr/local/include/opencv /usr/include/opencv
+$ sudo ln -s /usr/local/include/opencv2 /usr/include/opencv2
 ```
 
 
@@ -84,11 +88,23 @@ $ sudo chmod +x install_opencv_3.4.0.sh
 $ sudo ./install_opencv_3.4.0.sh
 ```
 3. Link to `/usr/include`:
-   - `ln -s /usr/local/include/opencv /usr/include/opencv`
-   - `ln -s /usr/local/include/opencv2 /usr/include/opencv2`
+   - `sudo ln -s /usr/local/include/opencv /usr/include/opencv`
+   - `sudo ln -s /usr/local/include/opencv2 /usr/include/opencv2`
 4. Remove OpenCV 4.X.X packages.
    - `sudo rm -rf /usr/include/opencv4`
    - `sudo rm -rf /usr/local/lib/cmake/opencv4`
+
+
+# darknet_ros
+https://github.com/leggedrobotics/darknet_ros
+
+
+## Dependencies
+```
+$ sudo apt install ros-melodic-cv-bridge
+$ sudo apt install ros-melodic-uvc-camera
+```
+Firstly, you have to
 
 
 # References
